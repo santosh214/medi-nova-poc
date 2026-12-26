@@ -4,4 +4,4 @@ out
 coverage
 npm-debug.log*
 yarn-debug.log*
-.env*
+config.bat
